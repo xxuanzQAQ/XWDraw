@@ -1,0 +1,10 @@
+[project]
+name = "gsuid-plugin-xwdraw"
+version = "1.3.0"
+description = "小岸 SD 绘图插件：来点绘图、参考图重绘、云端预设、统计排行与图片元数据"
+requires-python = ">=3.11,<4.0"
+dependencies = []
+
+[build-system]
+requires = ["pdm-backend"]
+build-backend = "pdm.backend"
